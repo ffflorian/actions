@@ -4,7 +4,7 @@
   "devDependencies": {
     "@ffflorian/oxfmt-config": "1.5.1",
     "@nx/js": "24.0.6",
-    "lefthook": "2.2.2",
+    "lefthook": "2.2.4",
     "nx": "24.0.6",
     "oxfmt": "0.80.0"
   },
