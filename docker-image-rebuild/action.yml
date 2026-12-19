@@ -69,6 +69,7 @@ runs:
       id: docker-meta
       uses: docker/metadata-action@80c7e94dd9b9319bd5eb7a0e0fe9291e23a2a2e9
       with:
+        context: git
         images: ghcr.io/${{ inputs.image_name }}
         tags: type=raw,value=${{ steps.release.outputs.version }}
 
