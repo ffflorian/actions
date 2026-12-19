@@ -55,6 +55,8 @@ This file explains how coding agents should work in this repository.
 This repository contains reusable GitHub Actions:
 
 - `coolify-deploy`: Trigger a Coolify deployment and optionally wait for completion.
+- `docker-image-rebuild`: Rebuild the Docker image of the latest release without creating a new release.
+- `docker-image-release`: Create semantic releases and publish Docker images to GHCR.
 - `force-release`: Force a semantic-release by temporarily injecting `releaseRules` and running semantic-release.
 - `git-mirror`: Mirror repository refs to GitLab and/or Codeberg over SSH.
 - `github-action-release`: Create semantic releases and maintain major/latest tags.
