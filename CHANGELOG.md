@@ -1,3 +1,10 @@
+# [1.31.0](https://github.com/ffflorian/actions/compare/v1.30.14...v1.31.0) (2026-12-19)
+
+
+### Features
+
+* add docker-image-rebuild action ([#198](https://github.com/ffflorian/actions/issues/198)) ([07c3209](https://github.com/ffflorian/actions/commit/07c3209ab3c1b387d101d2f1388a40ef7520034e))
+
 ## [1.30.14](https://github.com/ffflorian/actions/compare/v1.30.13...v1.30.14) (2026-11-11)
 
 
