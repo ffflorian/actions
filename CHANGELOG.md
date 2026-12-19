@@ -1,3 +1,10 @@
+## [1.31.1](https://github.com/ffflorian/actions/compare/v1.31.0...v1.31.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **docker-image-rebuild:** use git context for image metadata ([#199](https://github.com/ffflorian/actions/issues/199)) ([956f209](https://github.com/ffflorian/actions/commit/956f20919c0f3a752dee2e1f3538ad44a08b661e))
+
 # [1.31.0](https://github.com/ffflorian/actions/compare/v1.30.14...v1.31.0) (2026-12-19)
 
 
